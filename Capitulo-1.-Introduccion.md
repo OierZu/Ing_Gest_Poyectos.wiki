@@ -1,3 +1,5 @@
+En este resumen recogemos los conceptos clave y los discutimos en detalle para preparar una exposición efectiva sobre el capítulo de introducción en el contexto de la gestión ágil y el marco Scrum.
+
 # Agilidad
 La agilidad es una respuesta a la necesidad de adaptabilidad y flexibilidad en entornos que cambian rápidamente, en contraposición a una gestión de proyectos predecible, que es más rígida y adecuada a entornos más estables. La agilidad enfatiza la adaptación continua al entorno y las necesidades del cliente, comenzando con un producto mínimo viable y mejorando iterativamente. 
 
