@@ -29,6 +29,7 @@ Scrum es un marco que permite la agilidad a través de roles, artefactos y event
 # Desmontando la gestión de proyectos
 La gestión predictiva tradicional suele ser ineficaz en entornos dinámicos y cambiantes, mientras que la gestión evolutiva es más adaptable y está alineada con principios ágiles como la colaboración, la adaptabilidad y el aprendizaje continuo.
 
+<img width="355" alt="image" src="https://user-images.githubusercontent.com/126705295/231801029-cde1b664-b25f-4be1-8d14-43af1956ab7c.png">
 # Desarrollo
 En el caso de un desarrollo completo, la descripción de lo que se desea obtener está disponible al inicio del proyecto.
 En los desarrollos incrementales, la descripción completa de lo que se desea obtener no está disponible al inicio
@@ -42,7 +43,8 @@ En una producción basada en procesos: el conocimiento es explícito.
 En la producción basada en las personas: el conocimiento es tácito.
 
 # Gestión predictiva vs Gestión evolutiva
-Se discuten las diferencias entre la gestión predictiva, que apunta a un control y planificación detallados, y la gestión evolutiva, que es flexible y adaptable a las condiciones cambiantes y promueve la innovación y la respuesta rápida a las demandas del mercado
+Se discuten las diferencias entre la gestión predictiva, que apunta a un control y planificación detallados, y la gestión evolutiva, que es flexible y adaptable a las condiciones cambiantes y promueve la innovación y la respuesta rápida a las demandas del mercado.
+<img width="380" alt="image" src="https://user-images.githubusercontent.com/126705295/231800683-3ada2e53-36d9-4f65-a417-416bdecf8a86.png">
 
 # Diferenciando prácticas de principios y valores
 Enfatiza la importancia de comprender y distinguir las prácticas específicas que pueden cambiar de los principios y valores subyacentes que deben permanecer iguales para mantener la integridad de una gobernanza flexible.
