@@ -20,6 +20,8 @@ Enfatiza la capacidad de adaptarse y responder al cambio en lugar de seguir un p
 
 #  Los 12 principios son:
 Los 12 principios del Manifiesto Ágil incluyen satisfacer las necesidades de los clientes con entrega temprana y continua, cumplir con los cambios de requisitos, entregar software que funcione con frecuencia, trabajar en estrecha colaboración con equipos comerciales y de desarrollo y fomentar un entorno sostenible donde las personas puedan mantener una estabilidad continua.
+<img width="376" alt="image" src="https://user-images.githubusercontent.com/126705295/231793378-b07398fc-3c8b-4521-82b5-11a0674f8dbe.png">
+
 
 # Scrum
 Scrum es un marco que permite la agilidad a través de roles, artefactos y eventos definidos que estructuran el ciclo de desarrollo del producto. Promover la autogestión y la colaboración en equipo para lograr una entrega de productos incremental y regular
