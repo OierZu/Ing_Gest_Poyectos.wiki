@@ -2,10 +2,8 @@
 
 # Valores
 
-#Las personas y sus roles
+# Las personas y sus roles
 
 # Artefactos
 
-#Eventos
-
-Prácticas para flexibilizar Scrum
+# Eventos
